@@ -50,7 +50,7 @@ dependencies {
 	runtimeOnly 'io.jsonwebtoken:jjwt-jackson:0.13.0'
 
 	// argon
-	implementation 'org.bouncycastle:bcprov-jdk18on:1.83'
+	implementation 'org.bouncycastle:bcprov-jdk18on:1.84'
 
 
 	// as client eureka
